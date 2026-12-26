@@ -1,4 +1,4 @@
-FROM node:10.24-alpine
+FROM node:26.15-alpine
 LABEL Maintainer="ymmmtym"
 
 WORKDIR /opt/app
