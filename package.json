@@ -37,7 +37,7 @@
     "copy-webpack-plugin": "^14.0.0",
     "cross-spawn": "^6.0.0",
     "css-loader": "^7.0.0",
-    "eslint": "^10.0.0",
+    "eslint": "^10.17.0",
     "eslint-config-standard": "^17.0.0",
     "eslint-friendly-formatter": "^4.0.0",
     "eslint-loader": "^4.0.0",
